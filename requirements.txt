@@ -1,0 +1,14 @@
+opencv-python
+numpy
+pillow
+torch
+torchvision
+facenet-pytorch
+ultralytics
+deep-sort-realtime
+pyodbc
+pandas
+streamlit
+scikit-learn
+scipy
+onnxruntime
